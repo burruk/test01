@@ -1,0 +1,10 @@
+{
+    "db": {
+        "host": "localhost",
+        "port": 3306,
+        "database": "to-do-list",
+        "username": "ваш_пользователь",
+        "password": "ваш_пароль",
+        "charset": "utf8mb4"
+    }
+}

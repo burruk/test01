@@ -1,0 +1,7 @@
+RewriteEngine On
+RewriteBase /api/
+
+# tasks или tasks/{id} — id опционален (для create/list не нужен)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^tasks(/([^/]+))?$ index.php?id=$2 [L,QSA]
